@@ -1,0 +1,18 @@
+name: beyibo-growth-mcp
+image: mcp/beyibo-growth-mcp
+type: server
+meta:
+  category: analytics
+  tags:
+    - mobile-growth
+    - aso
+    - apple-ads
+    - google-ads
+    - pricing
+about:
+  title: Beyibo Growth
+  description: Offline-first mobile app growth tools for Apple Ads bid ladders, Google Ads search-term waste, 42-country PPP pricing, ad creative wedges, 1-star review clustering, ASO metadata audits, and paywall unit economics.
+  icon: https://beyibo.com/assets/studio-icon.png
+source:
+  project: https://github.com/berdemyahsi/beyibo-growth-mcp
+  commit: 89c033b43c6e5d22af69d83028b42e6e88431c52
